@@ -9,10 +9,9 @@
 </head>
 <body>
   <!--
-    CONFIGURATION RAPIDE AVANT DÉPLOIEMENT :
-    1. Remplacez #chrome-web-store par l'URL de votre extension une fois publiée.
-    2. Remplacez #checkout-pro et #checkout-agency par vos 2 liens Checkout LemonSqueezy.
-    3. Remplacez youness.rouky@gmail.com si vous souhaitez utiliser un autre email de support.
+    CONFIGURATION :
+    - Checkout Pro (39 CA$) et Agence (99 CA$) connectés à Stripe (mode Sandbox).
+    - Pensez à remplacer #chrome-web-store par l'URL du store après validation Google.
   -->
 
   <header class="nav">
@@ -154,14 +153,14 @@
       <div class="container">
         <div class="section-head">
           <h2>Tarifs simples, rentabilisés dès le 1er audit vendu</h2>
-          <p>Facturation sécurisée avec TVA européenne gérée automatiquement par LemonSqueezy. Sans engagement.</p>
+          <p>Paiement sécurisé et taxes/TVA gérées automatiquement par Stripe Managed Payments. Sans engagement.</p>
         </div>
 
         <div class="grid-3">
           <div class="pricing-card">
             <h3 class="plan-name">Gratuit</h3>
             <p class="plan-desc">Pour tester sur vos propres sites ou découvrir l'outil.</p>
-            <div class="plan-price">0 € <span>/ mois</span></div>
+            <div class="plan-price">0 CA$ <span>/ mois</span></div>
             <ul class="check-list">
               <li>Audits RGPD & Consent Mode v2 dans Chrome</li>
               <li>Audits Accessibilité EAA dans Chrome</li>
@@ -174,28 +173,28 @@
           <div class="pricing-card">
             <h3 class="plan-name">Pro</h3>
             <p class="plan-desc">Idéal pour freelances SEO/SEA, intégrateurs et consultants.</p>
-            <div class="plan-price">29 € <span>/ mois</span></div>
+            <div class="plan-price">39 CA$ <span>/ mois</span></div>
             <ul class="check-list">
               <li>Audits RGPD + Accessibilité EAA illimités</li>
               <li>Rapports PDF illimités <strong>sans filigrane</strong></li>
               <li>Email de prospection automatique FR / EN</li>
               <li>2 activations navigateur incluses</li>
             </ul>
-            <a class="btn btn-secondary btn-full" href="#checkout-pro">Choisir le plan Pro</a>
+            <a class="btn btn-secondary btn-full" href="https://buy.stripe.com/test_7sY5kE1nd2Yo3ZTaVg6Vq00" target="_blank" rel="noopener noreferrer">Choisir le plan Pro</a>
           </div>
 
           <div class="pricing-card featured">
             <span class="popular-tag">Recommandé Agences</span>
             <h3 class="plan-name">Agence Marque Blanche</h3>
             <p class="plan-desc">Votre logo, vos couleurs et votre TJM sur chaque rapport client.</p>
-            <div class="plan-price">69 € <span>/ mois</span></div>
+            <div class="plan-price">99 CA$ <span>/ mois</span></div>
             <ul class="check-list">
               <li>Tout le plan Pro (RGPD + Accessibilité EAA)</li>
               <li><strong>100 % Marque Blanche</strong> (logo, couleur, pied de page agence)</li>
               <li>Chiffrage budgétaire automatique basé sur votre TJM</li>
               <li>5 activations pour votre équipe + support prioritaire</li>
             </ul>
-            <a class="btn btn-primary btn-full" href="#checkout-agency">Activer Marque Blanche</a>
+            <a class="btn btn-primary btn-full" href="https://buy.stripe.com/test_cNi9AU6HxfLafIB6F06Vq01" target="_blank" rel="noopener noreferrer">Activer Marque Blanche</a>
           </div>
         </div>
       </div>
@@ -214,15 +213,15 @@
           </details>
           <details class="faq-item">
             <summary>Comment activer mon abonnement dans l'extension Chrome ?</summary>
-            <p>Après paiement sur LemonSqueezy, vous recevez immédiatement une clé de licence par email. Collez-la dans l'onglet <strong>Marque Blanche</strong> du Side Panel et cliquez sur <strong>Activer</strong>.</p>
+            <p>Dès la validation de votre paiement sécurisé sur Stripe, votre clé de licence s'affiche immédiatement. Collez-la dans l'onglet <strong>Marque Blanche</strong> du Side Panel et cliquez sur <strong>Activer</strong>.</p>
           </details>
           <details class="faq-item">
             <summary>Est-ce que ça fonctionne aussi sur Microsoft Edge ou Brave ?</summary>
             <p>Oui ! L'extension Manifest V3 est 100 % compatible avec Google Chrome, Microsoft Edge, Brave, Arc et Vivaldi.</p>
           </details>
           <details class="faq-item">
-            <summary>Puis-je obtenir une facture avec numéro de TVA intracommunautaire ?</summary>
-            <p>Oui, LemonSqueezy émet automatiquement une facture conforme avec votre numéro de TVA dès le paiement.</p>
+            <summary>Puis-je obtenir une facture conforme avec taxes / numéro de TVA ?</summary>
+            <p>Oui, Stripe Managed Payments génère automatiquement une facture conforme avec votre nom d'entreprise et votre numéro de TVA/taxe dès le paiement.</p>
           </details>
         </div>
       </div>

@@ -38,7 +38,7 @@
     <ul>
       <li><strong>Données d'audit de la page active (uniquement au clic) :</strong> lorsque vous cliquez sur « Lancer l'audit », l'extension collecte les métadonnées techniques de l'onglet actif (URL, titre de la page, CMS détecté, noms des cookies publics, requêtes de traceurs tiers, état de Google Consent Mode v2, détection de la bannière CMP, et violations techniques <code>axe-core</code> ainsi que les captures d'éléments si vous avez coché cette option). Ces données sont transmises à notre serveur API uniquement pour calculer le score, générer l'aperçu et produire votre rapport PDF. <strong>Elles ne sont pas conservées en base de données après génération du rapport.</strong></li>
       <li><strong>Préférences Marque Blanche (stockage local) :</strong> votre nom d'agence, site web, email de contact, couleur, TJM, logo et clé de licence sont stockés localement dans votre navigateur via <code>chrome.storage.local</code>.</li>
-      <li><strong>Gestion des licences et facturation :</strong> si vous souscrivez à un plan payant, les paiements et la facturation sont traités par notre prestataire <strong>LemonSqueezy</strong> (Merchant of Record). Notre API stocke uniquement votre clé de licence, le plan associé, son statut (actif/expiré) et l'adresse email liée à la licence afin de débloquer les fonctionnalités Pro/Agence.</li>
+      <li><strong>Gestion des licences et facturation :</strong> si vous souscrivez à un plan payant, les paiements et la facturation sont traités par notre prestataire <strong>Stripe (Managed Payments)</strong>. Notre API stocke uniquement votre clé de licence, le plan associé, son statut (actif/expiré) et l'adresse email liée à l'abonnement afin de débloquer les fonctionnalités Pro/Agence.</li>
     </ul>
 
     <h2>3. Permissions navigateur utilisées</h2>
@@ -51,7 +51,7 @@
 
     <h2>4. Partage et transfert de données</h2>
     <p>
-      Nous ne vendons, ne louons et ne transférons aucune donnée de navigation à des courtiers de données, réseaux publicitaires ou tiers non essentiels. Les seuls sous-traitants techniques intervenant dans le fonctionnement du service sont notre hébergeur cloud (exécution éphémère de l'API PDF) et LemonSqueezy (paiement et validation des licences).
+      Nous ne vendons, ne louons et ne transférons aucune donnée de navigation à des courtiers de données, réseaux publicitaires ou tiers non essentiels. Les seuls sous-traitants techniques intervenant dans le fonctionnement du service sont notre hébergeur cloud (exécution éphémère de l'API PDF) et Stripe (paiement et gestion des abonnements).
     </p>
 
     <h2>5. Durée de conservation &amp; droits RGPD</h2>
