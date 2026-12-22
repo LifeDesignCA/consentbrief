@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ConsentBrief & A11yBrief — Audit RGPD, Consent Mode v2 & Accessibilité EAA en PDF Marque Blanche</title>
+  <meta name="description" content="L'extension Chrome pensée pour les agences web, freelances tracking et DPO : auditez les cookies CNIL, Google Consent Mode v2 et l'accessibilité EAA en 1 clic et exportez un PDF marque blanche." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!--
+    CONFIGURATION RAPIDE AVANT DÉPLOIEMENT :
+    1. Remplacez #chrome-web-store par l'URL de votre extension une fois publiée.
+    2. Remplacez #checkout-pro et #checkout-agency par vos 2 liens Checkout LemonSqueezy.
+    3. Remplacez youness.rouky@gmail.com si vous souhaitez utiliser un autre email de support.
+  -->
+
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="logo" href="index.html">
+        <span class="logo-mark">C</span>
+        <span>ConsentBrief</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#modules">Fonctionnalités</a>
+        <a href="#workflow">Comment ça marche</a>
+        <a href="#pricing">Tarifs</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <a class="btn btn-primary" href="#pricing">Installer sur Chrome</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="badge">Extension Chrome & Edge · Suite Conformité Agence</div>
+          <h1>Auditez le <span>RGPD, Consent Mode v2</span> et l'EAA en 30 secondes.</h1>
+          <p class="hero-lead">
+            Détectez les cookies déposés avant consentement, vérifiez les 4 signaux Google Consent Mode v2 et les erreurs d'accessibilité EAA, puis téléchargez un <strong>rapport PDF à votre logo</strong> + l'email de prospection prêt à envoyer.
+          </p>
+          <div class="hero-cta">
+            <a class="btn btn-primary btn-lg" id="cta-install" href="#pricing">Installer gratuitement sur Chrome</a>
+            <a class="btn btn-secondary btn-lg" href="#modules">Voir les 2 modules d'audit</a>
+          </div>
+          <div class="hero-proof">
+            <span>✓ Aucun compte requis pour tester</span>
+            <span>✓ Compatible Shopify, WordPress, PrestaShop, Webflow</span>
+            <span>✓ PDF Marque Blanche prêt à envoyer au client</span>
+          </div>
+        </div>
+
+        <div class="mock-card" aria-label="Aperçu du Side Panel ConsentBrief">
+          <div class="mock-top">
+            <span>🍪 ConsentBrief · Side Panel Chrome</span>
+            <span class="mock-pill">Audit en 1 clic</span>
+          </div>
+          <div class="mock-body">
+            <div class="mock-score-row">
+              <div class="mock-ring">
+                <span>24</span>
+                <small>/100</small>
+              </div>
+              <div>
+                <div class="risk-tag">Risque CNIL élevé</div>
+                <div style="font-weight: 800; font-size: 14px;">boutique-client.fr</div>
+                <div style="font-size: 12px; color: #475569;">CMS : Shopify · CMP : CookieYes · Est. 1,5 j</div>
+              </div>
+            </div>
+
+            <div class="mock-signals">
+              <div class="mock-sig"><code>ad_storage</code><span class="sig-bad">missing</span></div>
+              <div class="mock-sig"><code>analytics_storage</code><span class="sig-bad">missing</span></div>
+              <div class="mock-sig"><code>ad_user_data</code><span class="sig-warn">missing</span></div>
+              <div class="mock-sig"><code>ad_personalization</code><span class="sig-warn">missing</span></div>
+            </div>
+
+            <div class="mock-finding">
+              <strong>Critique :</strong> 3 cookies publicitaires/analytics (<code>_fbp</code>, <code>_ga</code>, <code>_gcl_au</code>) déposés avant consentement + bouton « Refuser » absent au 1er niveau.
+            </div>
+
+            <a class="btn btn-primary btn-full" href="#pricing">Télécharger le PDF Marque Blanche</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="modules" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Deux audits légaux à fort ROI dans une seule extension</h2>
+          <p>Remplacez 4 extensions techniques illisibles par un seul outil pensé pour closer des missions de mise en conformité.</p>
+        </div>
+
+        <div class="grid-2">
+          <article class="card">
+            <div class="card-icon">🍪</div>
+            <h3>ConsentBrief — RGPD, Cookies & Consent Mode v2</h3>
+            <p>Vérifiez en direct si un site respecte les règles CNIL/ePrivacy et protège le suivi des conversions Google Ads / Meta Ads.</p>
+            <ul class="check-list">
+              <li>Détection des cookies marketing & analytics déposés avant accord (<code>_fbp</code>, <code>_ga</code>, <code>_gcl_au</code>, <code>_ttp</code>, Hotjar, Clarity…)</li>
+              <li>Lecture directe des 4 signaux <strong>Google Consent Mode v2</strong> (<code>dataLayer</code>, <code>google_tag_data</code>, <code>gcs</code>/<code>gcd</code>)</li>
+              <li>Détection de 15+ CMP (Axeptio, Didomi, Cookiebot, Complianz, CookieYes, Tarteaucitron…)</li>
+              <li>Contrôle du dark pattern CNIL : présence du bouton « Refuser » au 1er niveau</li>
+              <li>Snippets correctifs + conseils CMS + estimation TJM</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <div class="card-icon">♿</div>
+            <h3>A11yBrief — Accessibilité EAA / WCAG 2.2 / RGAA</h3>
+            <p>Transformez un scan technique <code>axe-core</code> en audit client compréhensible face à l'obligation européenne EAA.</p>
+            <ul class="check-list">
+              <li>Scan complet WCAG 2.2 AA / EAA directement sur la page active</li>
+              <li>Surlignage visuel des éléments fautifs et captures automatiques intégrées au PDF</li>
+              <li>Traduction claire en langage business + références EN 301 549 / RGAA</li>
+              <li>Recommandations concrètes par CMS (Shopify, WordPress, PrestaShop, Webflow)</li>
+              <li>Email de prospection personnalisé généré automatiquement (FR & EN)</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="workflow" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <h2>De la visite d'un prospect à la proposition commerciale en 30 secondes</h2>
+          <p>Pensé pour les agences web, agences SEA/SEO, freelances tracking et DPO.</p>
+        </div>
+
+        <div class="grid-3">
+          <div class="card">
+            <div class="step-num">1</div>
+            <h3>Ouvrez le site du prospect</h3>
+            <p>Naviguez sur n'importe quel site web (idéalement en fenêtre privée pour tester la 1ère visite) et ouvrez le Side Panel Chrome.</p>
+          </div>
+          <div class="card">
+            <div class="step-num">2</div>
+            <h3>Lancez l'audit en 1 clic</h3>
+            <p>L'extension analyse les cookies, trackers, la CMP, Google Consent Mode v2 ou les erreurs EAA/WCAG et calcule un score sur 100.</p>
+          </div>
+          <div class="card">
+            <div class="step-num">3</div>
+            <h3>Envoyez le PDF à votre marque</h3>
+            <p>Exportez un rapport A4 avec votre logo, vos couleurs et votre TJM, puis copiez l'email de prospection prêt à envoyer.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Tarifs simples, rentabilisés dès le 1er audit vendu</h2>
+          <p>Facturation sécurisée avec TVA européenne gérée automatiquement par LemonSqueezy. Sans engagement.</p>
+        </div>
+
+        <div class="grid-3">
+          <div class="pricing-card">
+            <h3 class="plan-name">Gratuit</h3>
+            <p class="plan-desc">Pour tester sur vos propres sites ou découvrir l'outil.</p>
+            <div class="plan-price">0 € <span>/ mois</span></div>
+            <ul class="check-list">
+              <li>Audits RGPD & Consent Mode v2 dans Chrome</li>
+              <li>Audits Accessibilité EAA dans Chrome</li>
+              <li>Surlignage en direct sur la page</li>
+              <li>Export PDF avec filigrane ConsentBrief</li>
+            </ul>
+            <a class="btn btn-secondary btn-full" href="#chrome-web-store">Installer sur Chrome</a>
+          </div>
+
+          <div class="pricing-card">
+            <h3 class="plan-name">Pro</h3>
+            <p class="plan-desc">Idéal pour freelances SEO/SEA, intégrateurs et consultants.</p>
+            <div class="plan-price">29 € <span>/ mois</span></div>
+            <ul class="check-list">
+              <li>Audits RGPD + Accessibilité EAA illimités</li>
+              <li>Rapports PDF illimités <strong>sans filigrane</strong></li>
+              <li>Email de prospection automatique FR / EN</li>
+              <li>2 activations navigateur incluses</li>
+            </ul>
+            <a class="btn btn-secondary btn-full" href="#checkout-pro">Choisir le plan Pro</a>
+          </div>
+
+          <div class="pricing-card featured">
+            <span class="popular-tag">Recommandé Agences</span>
+            <h3 class="plan-name">Agence Marque Blanche</h3>
+            <p class="plan-desc">Votre logo, vos couleurs et votre TJM sur chaque rapport client.</p>
+            <div class="plan-price">69 € <span>/ mois</span></div>
+            <ul class="check-list">
+              <li>Tout le plan Pro (RGPD + Accessibilité EAA)</li>
+              <li><strong>100 % Marque Blanche</strong> (logo, couleur, pied de page agence)</li>
+              <li>Chiffrage budgétaire automatique basé sur votre TJM</li>
+              <li>5 activations pour votre équipe + support prioritaire</li>
+            </ul>
+            <a class="btn btn-primary btn-full" href="#checkout-agency">Activer Marque Blanche</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <h2>Questions fréquentes</h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>L'extension lit-elle ma navigation en arrière-plan ?</summary>
+            <p>Non. L'extension utilise la permission minimale <code>activeTab</code> : elle ne lit absolument rien tant que vous n'avez pas cliqué sur le bouton « Lancer l'audit » sur l'onglet actif. Consultez notre <a href="privacy.html" style="color: #2563EB; text-decoration: underline;">Politique de confidentialité</a>.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Comment activer mon abonnement dans l'extension Chrome ?</summary>
+            <p>Après paiement sur LemonSqueezy, vous recevez immédiatement une clé de licence par email. Collez-la dans l'onglet <strong>Marque Blanche</strong> du Side Panel et cliquez sur <strong>Activer</strong>.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Est-ce que ça fonctionne aussi sur Microsoft Edge ou Brave ?</summary>
+            <p>Oui ! L'extension Manifest V3 est 100 % compatible avec Google Chrome, Microsoft Edge, Brave, Arc et Vivaldi.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Puis-je obtenir une facture avec numéro de TVA intracommunautaire ?</summary>
+            <p>Oui, LemonSqueezy émet automatiquement une facture conforme avec votre numéro de TVA dès le paiement.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>© 2026 ConsentBrief & A11yBrief. Tous droits réservés.</div>
+      <div class="footer-links">
+        <a href="privacy.html">Politique de confidentialité</a>
+        <a href="mailto:youness.rouky@gmail.com">Contact & Support</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

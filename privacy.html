@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Politique de confidentialité / Privacy Policy — ConsentBrief & A11yBrief</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="logo" href="index.html">
+        <span class="logo-mark">C</span>
+        <span>ConsentBrief</span>
+      </a>
+      <a class="btn btn-secondary" href="index.html">← Retour à l'accueil</a>
+    </div>
+  </header>
+
+  <main class="legal-wrap">
+    <h1>Politique de confidentialité / Privacy Policy</h1>
+    <p><strong>Dernière mise à jour / Last updated :</strong> 22 décembre 2026</p>
+
+    <div class="callout">
+      <strong>Chrome Web Store — Limited Use Compliance (English Summary)</strong><br />
+      ConsentBrief &amp; A11yBrief only accesses the active browser tab when the user explicitly clicks the audit button (<code>activeTab</code>). We do <strong>not</strong> run background tracking, do <strong>not</strong> collect browsing history, and do <strong>not</strong> sell or share user data with third parties. The use of information received from Google APIs or browser tabs adheres strictly to the
+      <a href="https://developer.chrome.com/docs/webstore/program-policies/limited-use" target="_blank" rel="noopener noreferrer" style="color: #1D4ED8; text-decoration: underline;">Chrome Web Store User Data Policy</a>, including the Limited Use requirements.
+    </div>
+
+    <h2>1. Éditeur du service</h2>
+    <p>
+      L'extension Chrome/Edge <strong>ConsentBrief &amp; A11yBrief</strong> et son API de génération de rapports PDF sont éditées par l'équipe ConsentBrief. Pour toute question relative à vos données personnelles, vous pouvez nous contacter à :
+      <a href="mailto:youness.rouky@gmail.com" style="color: #2563EB; text-decoration: underline;">youness.rouky@gmail.com</a>.
+    </p>
+
+    <h2>2. Données collectées et finalités</h2>
+    <p>L'extension fonctionne selon le principe de minimisation stricte des données :</p>
+    <ul>
+      <li><strong>Données d'audit de la page active (uniquement au clic) :</strong> lorsque vous cliquez sur « Lancer l'audit », l'extension collecte les métadonnées techniques de l'onglet actif (URL, titre de la page, CMS détecté, noms des cookies publics, requêtes de traceurs tiers, état de Google Consent Mode v2, détection de la bannière CMP, et violations techniques <code>axe-core</code> ainsi que les captures d'éléments si vous avez coché cette option). Ces données sont transmises à notre serveur API uniquement pour calculer le score, générer l'aperçu et produire votre rapport PDF. <strong>Elles ne sont pas conservées en base de données après génération du rapport.</strong></li>
+      <li><strong>Préférences Marque Blanche (stockage local) :</strong> votre nom d'agence, site web, email de contact, couleur, TJM, logo et clé de licence sont stockés localement dans votre navigateur via <code>chrome.storage.local</code>.</li>
+      <li><strong>Gestion des licences et facturation :</strong> si vous souscrivez à un plan payant, les paiements et la facturation sont traités par notre prestataire <strong>LemonSqueezy</strong> (Merchant of Record). Notre API stocke uniquement votre clé de licence, le plan associé, son statut (actif/expiré) et l'adresse email liée à la licence afin de débloquer les fonctionnalités Pro/Agence.</li>
+    </ul>
+
+    <h2>3. Permissions navigateur utilisées</h2>
+    <ul>
+      <li><code>activeTab</code> : autorise l'inspection de l'onglet courant uniquement après un clic volontaire de l'utilisateur.</li>
+      <li><code>scripting</code> : permet d'injecter localement le moteur <code>axe-core</code> et le collecteur Google Consent Mode v2 lors du lancement d'un audit.</li>
+      <li><code>sidePanel</code> : affiche l'interface d'audit et de marque blanche dans le panneau latéral de Chrome.</li>
+      <li><code>storage</code> : sauvegarde localement vos réglages de marque blanche et votre clé de licence.</li>
+    </ul>
+
+    <h2>4. Partage et transfert de données</h2>
+    <p>
+      Nous ne vendons, ne louons et ne transférons aucune donnée de navigation à des courtiers de données, réseaux publicitaires ou tiers non essentiels. Les seuls sous-traitants techniques intervenant dans le fonctionnement du service sont notre hébergeur cloud (exécution éphémère de l'API PDF) et LemonSqueezy (paiement et validation des licences).
+    </p>
+
+    <h2>5. Durée de conservation &amp; droits RGPD</h2>
+    <p>
+      Les payloads d'audit envoyés pour générer un PDF sont traités en mémoire vive et dans un répertoire temporaire immédiatement supprimé après la réponse HTTP. Les informations liées aux licences actives sont conservées pendant la durée de l'abonnement.
+    </p>
+    <p>
+      Conformément au RGPD, vous disposez d'un droit d'accès, de rectification, d'opposition et de suppression de vos données de licence en écrivant à
+      <a href="mailto:youness.rouky@gmail.com" style="color: #2563EB; text-decoration: underline;">youness.rouky@gmail.com</a>.
+    </p>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>© 2026 ConsentBrief &amp; A11yBrief.</div>
+      <div class="footer-links">
+        <a href="index.html">Accueil</a>
+        <a href="mailto:youness.rouky@gmail.com">Contact</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
